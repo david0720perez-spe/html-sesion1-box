@@ -5,14 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        *{
+            margin:0px;
+            padding:0;
+
+        }
         .padre{
             width: 500px;
             height: 400px;
             background-color: aquamarine;
             display: block;
+            margin:50px auto 40px auto;
+            padding-top: 10px;
+            box-shadow: 28px 30px 27px 8px rgba(0,87,255,0.87);
+            padding-bottom: 100px;
+
 
         }
         .hijo{
+            margin: auto;
+            margin-top:auto;
+            margin: left 50px;
+            margin-bottom: auto;
+            margin-right: 50px;
             width: 200px;
             height: 200px;
             background-color: red;  
@@ -22,15 +37,23 @@
             border-right: 10px double blue;
             border-bottom: 10px double green;
             border-left: 10px double black;
-
+            border-radius: 15px 30px 10px 20px;
+            border-bottom-left-radius:15px;
+            border-radius: 50%;
+        }
+        .hijo2{
+            margin-top: -100px;
         }
     </style>
 </head>
 <body>
     <div class="padre">
         <div class="hijo">
-            Hijo
+            Hijo 1
         </div>
+         <div class="hijo hijo2">
+            Hijo 2
+    </div>
     </div>
 </body>
 </html>
