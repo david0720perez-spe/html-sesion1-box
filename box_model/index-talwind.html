@@ -1,15 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta charset="UTF-8">
+  <title>Card sin @apply</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .card-border {
+      border: 2px solid black;
+      padding: 8px;
+    }
+
+    .card {
+      background-color: #e5e7eb; /* gray-200 */
+      width: 256px;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .icon {
+      font-size: 32px;
+      margin-bottom: -4px; /* pequeño defecto */
+    }
+
+    .title {
+      font-weight: bold;
+      margin: 8px 0;
+    }
+
+    .text {
+      font-size: 14px;
+      padding: 0 8px;
+      margin-bottom: 12px;
+    }
+
+    .button {
+      background-color: black;
+      color: white;
+      padding: 8px 24px;
+      border-radius: 9999px;
+      margin-left: 4px; /* pequeño defecto */
+      border: none;
+      cursor: pointer;
+    }
+  </style>
 </head>
-<body>
-    <div>
-        papa
-        <div>hijo</div>
+
+<body class="bg-gray-300 flex justify-center items-center h-screen">
+
+  <div class="card-border">
+    
+    <div class="card">
+      
+      <div class="icon">🐦</div>
+      
+      <h2 class="title">TWITTER</h2>
+      
+      <p class="text">
+        Lorem ipsum dolor sit amet,
+        consectetur adipisicing elit.
+      </p>
+      
+      <button class="button">
+        READ MORE
+      </button>
+
     </div>
+
+  </div>
+
 </body>
 </html>
